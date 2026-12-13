@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px system-ui; background: #f1f5f9; }
+header { background: #172554; color: white; padding: 20px; }
+main { display: flex; flex-wrap: wrap; gap: 20px; padding: 20px; }
+section { flex: 1 1 300px; background: white; padding: 20px;
+border-radius: 12px; }
+article, li { padding: 12px; border-bottom: 1px solid #ddd; }
+button { padding: 8px 12px; margin: 5px; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+h2 {color: black}
